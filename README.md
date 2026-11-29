@@ -1,62 +1,59 @@
-<div align="center">
-
-<!-- A visual hook: Split day-to-night developer persona artwork -->
-<img src="https://raw.githubusercontent.com/KNKDarK/KNKDarK/main/profile-banner.png" alt="KNKDarK Day & Night Split Developer Image" width="100%" style="max-height: 500px; object-fit: cover; border-radius: 10px; margin-bottom: 20px;" />
-
-# Hi, I'm Koushik 👋
-
-**Software Engineer • AI Systems & Backend Builder**
-
-[![GitHub](https://img.shields.io/badge/GitHub-KNKDarK-181717?style=for-the-badge&logo=github)](https://github.com/KNKDarK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafi-masthan-koushik-shaik-b79ba7356)
-[![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-FF6B35?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
-
-</div>
-
----
-
-### About Me
-- Building end-to-end AI systems, local LLM inference engines, RAG pipelines, and full-stack web platforms.
-- Focused on deterministic reliability, MCP agent tooling, and high-throughput backend architectures.
-- Currently exploring distributed systems, Rust tooling, and scalable AI operations workflows.
+<table>
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/KNKDarK/KNKDarK/main/profile-duality.png" alt="Day & Night Developer Duality" width="100%" style="border-radius: 12px;" />
+    </td>
+    <td width="66%" valign="middle">
+      <h1>Hi, I'm Koushik <code>&lt;/&gt;</code></h1>
+      <p><strong>By Day: Systems &amp; Full-Stack Architect</strong><br/>
+      <strong>By Night: Local AI, LLM Optimization &amp; Agent Builder</strong></p>
+      <p>Building deterministic backend architectures, local GGUF inference engines, and autonomous MCP tooling from Hyderabad, India.</p>
+      <p>
+        <a href="https://github.com/KNKDarK"><img src="https://img.shields.io/badge/GitHub-KNKDarK-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+        <a href="https://www.linkedin.com/in/shafi-masthan-koushik-shaik-b79ba7356"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF6B35?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <img src="https://img.shields.io/badge/Mode-24%2F7_Builder-1E3A8A?style=for-the-badge" alt="24/7 Builder" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛠 Tech Stack & Verified Skills
+### 🌗 Two Sides of My Stack
+
+| 🌅 Day Shift — Systems, Web & Infrastructure | 🌙 Night Shift — AI Agents, RAG & Local Inference |
+| :--- | :--- |
+| Full-stack web apps, deterministic APIs, idempotent webhooks, and Linux systems engineering. | Local quantized LLMs, VRAM/NVMe layer-splitting, vector search, and MCP agent workflows. |
 
 <!-- START_SKILLS -->
 **Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FF6B35?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-0F172A?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E3A8A?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F97316?style=flat-square&logo=javascript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-EA580C?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-1D4ED8?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=white)
 
 **Frameworks & Backend**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=FF6B35)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-1E3A8A?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-0F172A?style=flat-square&logo=django&logoColor=white)
 
-**AI, Agents & Data**  
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-4B32C3?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-**Infrastructure & DevOps**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**AI, Agents & Infrastructure**  
+![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-FF6B35?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_pgvector-1E3A8A?style=flat-square&logo=postgresql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA580C?style=flat-square&logo=n8n&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1D4ED8?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FF6B35)
 <!-- END_SKILLS -->
 
 ---
 
-### 🚀 Featured Engineering Projects
+### 🚀 Featured Builds
 
 <!-- START_PROJECTS -->
 | Project | Overview | Core Stack |
@@ -69,7 +66,7 @@
 
 ---
 
-### ⚡ Recent Engineering Activity
+### ⚡ Recent Engineering Log
 
 <!-- START_ACTIVITY -->
 - Actively developing **ops-triage-platform** with Streamable HTTP MCP server integration and idempotent webhook handlers.
@@ -81,8 +78,8 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KNKDarK&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KNKDarK&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KNKDarK&show_icons=true&title_color=FF6B35&icon_color=FF6B35&text_color=E2E8F0&bg_color=0B1120&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KNKDarK&layout=compact&title_color=FF6B35&text_color=E2E8F0&bg_color=0B1120&hide_border=true)
 
 </div>
 <!---
